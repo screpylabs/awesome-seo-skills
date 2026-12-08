@@ -35,6 +35,7 @@ This list favours skills that have a public source, a clear `SKILL.md`-style wor
 | Skill | Best for | Notes |
 | --- | --- | --- |
 | [Programmatic SEO](https://www.skills.sh/coreyhaines31/marketingskills/programmatic-seo) | Templates, directories, comparison pages, locations, integrations, and glossaries | Focuses on quality controls, search intent, internal linking, and avoiding thin pages. |
+| [SensAI Free Skills](https://github.com/sensai-academy/sensai-free-skills) | Editing drafts for AI search: claim and source checks, entity-attribute-value extraction, query expansion. | Eight skills. Tested in Claude Code and Codex CLI. Includes Cursor and Pi folders. The skills make no external requests. |
 | [SEO Blog Post Optimizer](https://github.com/WesleySmits/agent-skills/tree/main/.agent/skills/seo-blog-post-optimizer) | Improving an existing article | Useful as a compact workflow for content refreshes and on-page improvements. |
 | [SEO Keyword Research](https://github.com/WesleySmits/agent-skills/tree/main/.agent/skills/seo-keyword-research) | Keyword expansion and intent analysis | A small, inspectable skill for planning content around demand and intent. |
 | [SEO Metadata Generator](https://github.com/WesleySmits/agent-skills/tree/main/.agent/skills/seo-metadata-generator) | Titles, descriptions, Open Graph metadata, and JSON-LD | Use with page-level review; generated metadata should not replace intent research. |
