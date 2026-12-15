@@ -48,6 +48,7 @@ GEO, AEO, and AI search optimisation complement traditional SEO. The goal is to 
 | [SEO/GEO](https://www.skills.sh/resciencelab/opc-skills/seo-geo) | Traditional search plus AI search engines | Covers technical checks, content structure, AI bot access, and schema-related work. |
 | [Generative Engine Optimization](https://www.skills.sh/kostja94/marketing-skills/generative-engine-optimization) | GEO/AEO strategy | A narrower playbook for citation visibility in AI-generated answers. |
 | [GEO Audit](https://www.skills.sh/zubair-trabzada/geo-seo-claude/geo-audit) | A website-level GEO readiness audit | Useful for turning AI-search findings into a prioritised improvement plan. |
+| [SeoByAgents AI Visibility Audit](https://github.com/SeoByAgents/seobyagents/tree/main/skills/ai-visibility-audit) | Budgeted brand-visibility and competitor research | MIT skill; requires SeoByAgents MCP, an activated account and paid credits; sends research prompts to the hosted service and data providers. |
 
 ## Schema and structured data
 
