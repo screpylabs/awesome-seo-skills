@@ -29,6 +29,7 @@ This list favours skills that have a public source, a clear `SKILL.md`-style wor
 | [Agentic SEO Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) | Technical audits, JavaScript rendering, sitemaps, performance, visual analysis, and GitHub SEO | Broad multi-skill package; review its Python and optional Playwright requirements first. |
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | Claude-oriented audit and research workflows | The Claude counterpart to a larger SEO workflow ecosystem. |
 | [NotFair SEO Drift](https://github.com/nowork-studio/NotFair/tree/main/seo/seo-drift) | Baseline-and-compare monitoring for rankings, indexation, metadata, canonical/noindex directives, schema, and on-page elements | Optional connected Google Search Console data is available through a hosted NotFair MCP connection; live-page inputs work without it. |
+| [SEO Release Watch](https://github.com/Damfortx/agent-tools-x402/tree/main/skills/marketing/seo-release-watch) | Compares static landing pages after releases for new noindex directives and title issues while retaining baselines for failed pages. | Client-side scheduling and an x402 wallet on Solana. Paid API, 0.030 USDC per batch of up to three URLs, including partial results. |
 
 ## Content, keywords, and programmatic SEO
 
