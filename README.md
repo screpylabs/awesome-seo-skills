@@ -29,6 +29,7 @@ This list favours skills that have a public source, a clear `SKILL.md`-style wor
 | [Agentic SEO Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) | Technical audits, JavaScript rendering, sitemaps, performance, visual analysis, and GitHub SEO | Broad multi-skill package; review its Python and optional Playwright requirements first. |
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | Claude-oriented audit and research workflows | The Claude counterpart to a larger SEO workflow ecosystem. |
 | [NotFair SEO Drift](https://github.com/nowork-studio/NotFair/tree/main/seo/seo-drift) | Baseline-and-compare monitoring for rankings, indexation, metadata, canonical/noindex directives, schema, and on-page elements | Optional connected Google Search Console data is available through a hosted NotFair MCP connection; live-page inputs work without it. |
+| [yaSEO Search Console](https://github.com/hsr88/yaseo-skills/tree/main/skills/yaseo-gsc) | Separates the effects of changing impressions and click-through rates on Google search clicks and flags gaps in the comparison. | Python 3.10+ for report scripts. Works offline with exports or sample data. Live queries need authorised Search Console access. |
 
 ## Content, keywords, and programmatic SEO
 
